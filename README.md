@@ -1,1 +1,1 @@
-# LP2program
+print("hello")
